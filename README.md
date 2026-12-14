@@ -1,47 +1,63 @@
-<h1 align="center">Hey, I'm sharp-boy799 👋</h1>
-<h3 align="center">Python developer who likes building systems from first principles</h3>
+<h1 align="center">Hey, I'm Festo Asango 👋</h1>
+<h3 align="center">Software developer who likes building systems from first principles</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Storage+engines+%E2%80%A2+Autograd+%E2%80%A2+Async+schedulers;Writing+the+tools+to+understand+the+tools;Building+my+own+J.A.R.V.I.S." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Python+%E2%80%A2+C+%E2%80%A2+C%2B%2B+%E2%80%A2+JavaScript;Ray+tracers+%E2%80%A2+Matching+engines+%E2%80%A2+Databases;Writing+the+tools+to+understand+the+tools;Building+my+own+J.A.R.V.I.S." alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🧠 About me
 
-- 🐍 I write **Python**, mostly systems-style code: databases, schedulers and ML internals.
-- 🔬 I learn by **rebuilding things from scratch**: an LSM-tree store, an autograd engine, a
-  workflow orchestrator.
-- ✅ Everything I ship has **tests and CI**, and benchmarks where it matters.
+- 💻 I work across **Python, C, C++ and JavaScript**, mostly on systems-style code: databases,
+  renderers, trading engines, schedulers and ML internals.
+- 🔬 I learn by **rebuilding things from scratch**: a path tracer, an exchange matching engine,
+  a spreadsheet engine, an LSM-tree store, an autograd engine.
+- ✅ Everything I ship has **tests and CI**, and benchmarks where it matters. My C and C++ runs
+  clean under sanitizers.
 - 🤖 Right now I'm building **J.A.R.V.I.S.**, a voice assistant that runs my laptop.
 
 ### 🚀 Featured projects
 
-| Project | What it is | Highlights |
-|---|---|---|
-| 🔥 [**emberdb**](https://github.com/sharp-boy799/emberdb) | Persistent LSM-tree key/value store | WAL with CRC32 crash recovery · skip-list memtable · mmap SSTables · bloom filters · compaction · ~143k writes/s in pure Python |
-| ∇ [**gradlite**](https://github.com/sharp-boy799/gradlite) | Autograd engine and neural-net library on NumPy | Broadcasting-aware backprop · batched matmul · Adam/AdamW · cosine LR · finite-difference gradient checks for every op |
-| ⚒️ [**flowforge**](https://github.com/sharp-boy799/flowforge) | Async DAG workflow engine | Dependencies from parameter names · retries with backoff · timeouts · content-addressed caching · fan-out · CLI |
-| 🤖 [**jarvis-core**](https://github.com/sharp-boy799/jarvis-core) | Modular desktop voice assistant | Plugin skills · regex + fuzzy intent routing · safe AST calculator · confirmation for destructive actions · Windows/macOS/Linux |
+| Project | Language | What it is | Highlights |
+|---|---|---|---|
+| ✨ [**lumen**](https://github.com/sharp-boy799/lumen) | C | Multithreaded path tracer | BVH · next-event estimation · glass and metal · caustics · PNG encoder from scratch · ASan/UBSan/TSan clean |
+| 📈 [**matchbook**](https://github.com/sharp-boy799/matchbook) | C++17 | Stock-exchange order matching engine | Price-time priority · limit/market/IOC/FOK · **5.6M ops/s, 102 ns median latency** · tested against a reference model |
+| ▦ [**gridcalc**](https://github.com/sharp-boy799/gridcalc) · [live demo](https://sharp-boy799.github.io/gridcalc/) | JavaScript | Spreadsheet engine with a browser UI | Pratt parser · 34 functions · dependency graph · incremental recalc · cycle detection |
+| 🔥 [**emberdb**](https://github.com/sharp-boy799/emberdb) | Python | Persistent LSM-tree key/value store | WAL crash recovery · skip-list memtable · mmap SSTables · bloom filters · compaction |
+| ∇ [**gradlite**](https://github.com/sharp-boy799/gradlite) | Python | Autograd engine and neural-net library | Broadcasting backprop · batched matmul · Adam/AdamW · gradient checks for every op |
+| ⚒️ [**flowforge**](https://github.com/sharp-boy799/flowforge) | Python | Async DAG workflow engine | Implicit wiring · retries with backoff · timeouts · content-addressed caching · fan-out |
+| 🤖 [**jarvis-core**](https://github.com/sharp-boy799/jarvis-core) | Python | Modular desktop voice assistant | Plugin skills · regex + fuzzy intent routing · safe calculator · Windows/macOS/Linux |
+
+<p align="center">
+  <a href="https://github.com/sharp-boy799/lumen"><img src="https://raw.githubusercontent.com/sharp-boy799/lumen/main/docs/cornell.png" height="230" alt="Cornell box rendered by lumen"></a>
+  <a href="https://sharp-boy799.github.io/gridcalc/"><img src="https://raw.githubusercontent.com/sharp-boy799/gridcalc/main/docs/screenshot.png" height="230" alt="gridcalc spreadsheet in the browser"></a>
+</p>
 
 ### 🛠️ Tech I use
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/asyncio-2C5BB4?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 
 ### 📚 Concepts I've implemented
 
-`LSM trees` · `write-ahead logging` · `bloom filters` · `skip lists` · `k-way merge` ·
-`reverse-mode autodiff` · `backpropagation` · `Adam` · `topological sort` · `cycle detection` ·
-`async scheduling` · `content-addressed caching` · `intent classification` · `safe expression evaluation`
+`path tracing` · `BVH` · `Monte Carlo integration` · `importance sampling` · `pthreads` ·
+`limit order books` · `price-time priority` · `object pools` · `differential testing` ·
+`Pratt parsing` · `dependency graphs` · `topological sort` · `cycle detection` ·
+`LSM trees` · `write-ahead logging` · `bloom filters` · `skip lists` ·
+`reverse-mode autodiff` · `backpropagation` · `async scheduling` · `content-addressed caching`
 
 ### 📊 GitHub stats
 
@@ -52,8 +68,9 @@
 
 ### 🎯 Currently working on
 
-- [ ] Leveled compaction and block compression for **emberdb**
-- [ ] `Conv2d` and a tiny transformer in **gradlite**
+- [ ] Triangle meshes and multiple importance sampling in **lumen**
+- [ ] A lock-free multi-symbol front end for **matchbook**
+- [ ] Multiple sheets and undo/redo in **gridcalc**
 - [ ] Wake-word detection and an Iron Man HUD for **jarvis-core**
 
 ---
